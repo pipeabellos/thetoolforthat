@@ -394,6 +394,7 @@
 | [**MagicPath**](https://www.magicpath.ai/) | AI-powered design tool for generating UIs from text prompts. |
 | [**Stitch**](https://stitch.withgoogle.com/) | Google AI-powered UI design tool for generating interfaces from text or images. |
 | [**Sleek**](https://sleek.design/) | AI-powered mobile app mockup generator. |
+| [**Kite**](https://kite.new/) | Agent-first design canvas where AI agents and your team edit the same UI file via hosted MCP. |
 
 ---
 
