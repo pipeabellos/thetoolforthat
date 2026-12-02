@@ -619,6 +619,7 @@
 | [**Seer**](https://www.getseer.com/) | Find leads in social media |
 | [**EezyCollab**](https://www.eezycollab.com/) | AI influencer marketing platform |
 | [**BoringLaunch**](https://www.boringlaunch.com/) | Submit startup to 100+ platforms |
+| [**Revenue Scout**](https://revenuescout.ai/) | Finds public social posts with buying intent and saves selected leads for follow-up. |
 
 ## Brand Monitoring
 
