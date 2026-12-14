@@ -534,6 +534,7 @@
 | [**new.email**](https://new.email/) | Create email templates using natural language |
 | [**Can I email**](https://www.caniemail.com/) | Email HTML/CSS compatibility tables |
 | [**Languine**](https://languine.ai/) | Localization infrastructure for startups |
+| [**Email Validation LLC**](https://email-validation.org/email-checker/) | Check one email address at a time in free browser checker, without signup. |
 
 ## Real-time Communication
 
