@@ -717,6 +717,7 @@
 | [**Lex**](https://lex.page/) | Collaborative document editor with AI |
 | [**Article**](https://article.app/) | Publishing platform |
 | [**Infography**](https://infography.in/) | Convert blog posts into infographics |
+| [**Klakk**](https://tryklakk.com/en/windows/) | Plays keyboard sounds while you type in Windows apps, with 14 sound packs and a three-day trial before a one-time purchase. |
 
 ---
 
