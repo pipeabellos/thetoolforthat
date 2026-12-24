@@ -121,6 +121,7 @@
 | [**OpenStatus**](https://www.openstatus.dev/) | Open-source uptime monitoring |
 | [**Blacksmith**](https://www.blacksmith.sh/) | Faster, cheaper GitHub Actions runners on high-performance bare-metal hardware |
 | [**Radar**](https://radarhq.io/) | Open-source Kubernetes UI for topology visualization, event timelines, and cluster auditing. |
+| [**Prism**](https://github.com/ThamaraiselvanS2005/prism) | Check translation JSON for missing messages and test multilingual layouts for clipped text. |
 
 ## Webhooks & Integrations
 
