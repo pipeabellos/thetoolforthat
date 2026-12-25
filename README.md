@@ -194,6 +194,7 @@
 | [**Supermemory**](https://supermemory.ai/) | Universal Memory API for AI applications |
 | [**Braintrust**](https://www.braintrust.dev/) | AI observability platform for evaluating LLM applications |
 | [**Parallel**](https://parallel.ai/) | Web API for AI systems to perform web searches |
+| [**Health Vietnam**](https://github.com/healthvietnam/healthvietnam.com) | Provides 60 browser-private clinical calculators (60/60 via zero-auth Remote MCP/OpenAPI), 52 health quizzes, and 5 SKILL.md packs for educational reference. |
 
 ## Voice & Speech
 
