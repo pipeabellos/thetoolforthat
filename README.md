@@ -700,6 +700,7 @@
 | [**Awesomic**](https://www.awesomic.com/) | Talent marketplace for designers and developers |
 | [**Polymer**](https://www.polymer.co/) | Applicant tracking system |
 | [**SideShift**](https://sideshift.app/) | UGC creator recruitment platform |
+| [**Jobs API**](https://thejobsapi.com/docs#us-preview) | Compare job listings by title, city and remote status using a daily US sample. |
 
 ## Contracts & Legal
 
