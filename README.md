@@ -627,6 +627,7 @@
 | [**Syften**](https://syften.com/) | Live keyword alert monitoring |
 | [**Octolens**](https://octolens.com/) | AI-powered brand monitoring for B2B SaaS |
 | [**AthenaHQ**](https://www.athenahq.ai/) | Track visibility across AI search engines |
+| [**UpvotePulse**](https://upvotepulse.com/tools/rss-migration-checker/) | Convert retired Reddit RSS searches into keyword monitoring rules. |
 
 ---
 
