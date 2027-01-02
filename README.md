@@ -580,6 +580,7 @@
 | [**Twenty**](https://twenty.com/) | #1 open-source CRM platform |
 | [**BuildBetter**](https://buildbetter.ai/) | AI-powered product team platform |
 | [**Unwrap**](https://www.unwrap.ai/) | AI customer intelligence platform |
+| [**obop**](https://obop.dev/) | Track leads, prepare sales quotes and invoice confirmed orders in a self-hosted CRM. |
 
 ## Forms & Surveys
 
